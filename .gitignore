@@ -1,0 +1,8 @@
+node_modules/
+.next/
+out/
+dist/
+*.tsbuildinfo
+# old design screenshots and source photo kept locally
+/*.jpg
+/family.png

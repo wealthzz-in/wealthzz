@@ -1,0 +1,2 @@
+import {Html,Head,Main,NextScript} from 'next/document'
+export default function Document(){return <Html lang="en"><Head/><body><Main/><NextScript/><script defer src="gsap.min.js"/><script defer src="ScrollTrigger.min.js"/><script defer src="run.js"/></body></Html>}
